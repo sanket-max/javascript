@@ -1,0 +1,106 @@
+/* 🌍 Default Light Mode */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: 0.3s;
+}
+.todo-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+h2 {
+  color: #333;
+}
+#modeToggle {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #444;
+  color: #fff;
+}
+.input-area {
+  display: flex;
+  margin: 20px 0;
+}
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+.input-area button {
+  padding: 12px 20px;
+  border: none;
+  background: #667eea;
+  color: #fff;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+li {
+  background: #f7f7f7;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+li.completed .task-name {
+  text-decoration: line-through;
+  color: gray;
+}
+.task-name {
+  font-weight: 500;
+  color: #444;
+  cursor: pointer;
+}
+.delete {
+  background: #ff4b5c;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.delete:hover {
+  background: darkred;
+}
+
+/* 🌙 Dark Mode */
+body.dark {
+  background: #1e1e2e;
+}
+body.dark .todo-box {
+  background: #2c2c3e;
+  color: white;
+}
+body.dark h2 {
+  color: #fff;
+}
+body.dark .task-name {
+  color: #ddd;
+}
+body.dark li {
+  background: #3b3b4f;
+}
